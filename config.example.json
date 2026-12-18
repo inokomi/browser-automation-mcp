@@ -1,0 +1,70 @@
+{
+  "$comment": "Copy to browser-mcp.config.json (auto-loaded from the project root) or point BROWSER_MCP_CONFIG at it. Relative paths resolve against this file's directory. Environment variables override values here.",
+  "browser": {
+    "type": "chromium",
+    "headless": true,
+    "args": [],
+    "allowUnsafeArgs": false,
+    "slowMoMs": 0,
+    "viewport": { "width": 1280, "height": 800 },
+    "ignoreHttpsErrors": false
+  },
+  "timeouts": {
+    "defaultMs": 10000,
+    "navigationMs": 30000,
+    "maxMs": 120000
+  },
+  "sessions": {
+    "idleTimeoutMs": 1800000,
+    "maxSessions": 5,
+    "maxTabsPerSession": 20,
+    "autoCreate": true
+  },
+  "paths": {
+    "screenshotDir": "screenshots",
+    "downloadDir": "downloads",
+    "authStorageDir": "storage/auth",
+    "userDataDir": "storage/profiles",
+    "uploadDirs": ["uploads"],
+    "logDir": "logs"
+  },
+  "output": {
+    "maxTextChars": 20000,
+    "maxHtmlChars": 50000,
+    "maxElements": 150,
+    "inlineScreenshotMaxBytes": 1500000
+  },
+  "logging": {
+    "level": "info",
+    "file": true,
+    "stderr": true,
+    "maxFileSize": "10m",
+    "maxFiles": 10,
+    "rotateFrequency": "daily",
+    "recentEntries": 1000
+  },
+  "permissions": {
+    "readOnly": false,
+    "allowNavigation": true,
+    "allowInteraction": true,
+    "allowFormSubmission": true,
+    "allowScreenshots": true,
+    "allowDownloads": false,
+    "allowUploads": false,
+    "allowJavaScriptExecution": false,
+    "allowHtmlAccess": true,
+    "allowAuthStateManagement": true,
+    "domains": {
+      "allowedDomains": [],
+      "blockedDomains": [],
+      "allowLocalhost": false,
+      "allowPrivateNetwork": false,
+      "allowFileUrls": false,
+      "resolveDns": true
+    },
+    "sensitiveActions": {
+      "confirmation": "elicit",
+      "requireConfirmation": ["evaluate", "upload", "save_auth_state", "delete_auth_state"]
+    }
+  }
+}

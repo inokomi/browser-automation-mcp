@@ -1,0 +1,51 @@
+{
+  "name": "browser-automation-mcp",
+  "version": "1.0.0",
+  "description": "Standalone Model Context Protocol server for Playwright browser automation: persistent sessions, tabs, inspection, screenshots, auth state and enforced permissions.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "browser-automation-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "config.example.json",
+    ".env.example",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "install-browsers": "playwright install chromium",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "smoke": "node scripts/smoke-client.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "browser-automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "pino": "^10.4.0",
+    "pino-roll": "^4.0.0",
+    "playwright": "^1.66.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

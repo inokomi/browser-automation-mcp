@@ -1,0 +1,25 @@
+node_modules/
+dist/
+coverage/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+browser-mcp.config.json
+
+# Runtime data (may contain authenticated session state - never commit)
+storage/*
+!storage/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+downloads/*
+!downloads/.gitkeep
+logs/*
+!logs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Test artifacts
+tests/.tmp/
+test-results/
